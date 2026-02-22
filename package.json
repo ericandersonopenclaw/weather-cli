@@ -1,0 +1,12 @@
+{
+  "name": "weather-cli",
+  "version": "0.1.0",
+  "description": "Simple weather CLI using wttr.in",
+  "bin": {
+    "weather": "./weather.js"
+  },
+  "main": "weather.js",
+  "keywords": ["weather", "cli", "forecast"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
